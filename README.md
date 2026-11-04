@@ -6,7 +6,7 @@
 
 Solo CGI director, 3D environment artist, and developer building production tools for **Unreal Engine, Blender, and ComfyUI**.
 
-[**Portfolio**](https://webportalim.github.io/) · [**MotionSmith website**](https://motionsmithai.blogspot.com/) · [**Fab store**](https://www.fab.com/sellers/Serqan) · [**YouTube**](https://www.youtube.com/@motionsmithai) · [**Launch & press kit**](LAUNCH_KIT.md)
+[**Portfolio**](https://webportalim.github.io/) · [**MotionSmith website**](https://www.motionsmithai.com/) · [**Fab store**](https://www.fab.com/sellers/Serqan) · [**YouTube**](https://www.youtube.com/@motionsmithai) · [**Launch & press kit**](LAUNCH_KIT.md)
 
 </div>
 
@@ -22,21 +22,21 @@ Solo CGI director, 3D environment artist, and developer building production tool
 
 Describe the action, shape the route, build the motion segment, and polish the performance in the same sequence as your cameras and shot timing.
 
-[**Get Pro V2 on Fab**](https://www.fab.com/listings/3d83439b-d1b1-4345-865e-08ed69b995b2) · [Watch the video](https://www.youtube.com/watch?v=ptCTMbEFt-Q) · [Product overview](https://github.com/webportalim/MotionSmith-AI-Pro-Text-to-Motion-for-Sequencer) · [Documentation](https://motionsmithai.blogspot.com/p/motionsmith-docs-v2.html)
+[**Get Pro V2 on Fab**](https://www.fab.com/listings/3d83439b-d1b1-4345-865e-08ed69b995b2) · [Watch the video](https://www.youtube.com/watch?v=ptCTMbEFt-Q) · [Product overview](https://github.com/webportalim/MotionSmith-AI-Pro-Text-to-Motion-for-Sequencer) · [Documentation](https://www.motionsmithai.com/p/motionsmith-docs-v2.html)
 
 ### MotionSmith Surface — AI Texturing for Blender
 
 Generate textures and create **PBR materials inside Blender** with a local ComfyUI backend. Work with image and text guidance, multi-view texturing, UV baking, and PBR maps.
 
-[**Repository & installation**](https://github.com/webportalim/MotionSmith-Surface) · [Documentation](https://motionsmithai.blogspot.com/p/motionsmith-surface-docs.html) · [Product page](https://motionsmithai.blogspot.com/p/motionsmith-surface.html)
+[**Repository & installation**](https://github.com/webportalim/MotionSmith-Surface) · [Documentation](https://www.motionsmithai.com/p/motionsmith-surface-docs.html) · [Product page](https://www.motionsmithai.com/p/motionsmith-surface.html)
 
 ### MotionSmith V1 — AI Animation Studio for Unreal Engine
 
 The original MotionSmith animation workflow for **Unreal Engine 5.8**: text-to-motion generation, timeline segments, pose editing, supported-character retargeting, and AnimationSequence export.
 
-[**Repository**](https://github.com/webportalim/MotionSmith-Kimodo-Animation-Studio) · [Fab listing](https://www.fab.com/listings/21c531e5-02b0-4d4a-960d-8cceab5dba34) · [V1 documentation](https://motionsmithai.blogspot.com/p/motionsmith-v1-docs.html)
+[**Repository**](https://github.com/webportalim/MotionSmith-Kimodo-Animation-Studio) · [Fab listing](https://www.fab.com/listings/21c531e5-02b0-4d4a-960d-8cceab5dba34) · [V1 documentation](https://www.motionsmithai.com/p/motionsmith-v1-docs.html)
 
-Explore [MotionSmith Animate](https://motionsmithai.blogspot.com/p/motionsmith-animate.html) and the wider [MotionSmith ecosystem](https://motionsmithai.blogspot.com/) for more animation, texturing, and production tools.
+Explore [MotionSmith Animate](https://www.motionsmithai.com/p/motionsmith-animate.html) and the wider [MotionSmith ecosystem](https://www.motionsmithai.com/) for more animation, texturing, and production tools.
 
 ## More on Fab
 
