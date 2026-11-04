@@ -4,7 +4,7 @@
 
 MotionSmith AI is a growing collection of tools focused on AI-assisted character animation and material creation. Developed by **OneManStudio**.
 
-- [MotionSmith AI website](https://motionsmithai.blogspot.com/)
+- [MotionSmith AI website](https://www.motionsmithai.com/)
 - [GitHub profile / project index](https://github.com/webportalim)
 - [MotionSmith Surface — GitHub](https://github.com/webportalim/MotionSmith-Surface)
 - [MotionSmith AI Animation Studio — GitHub](https://github.com/webportalim/MotionSmith-Kimodo-Animation-Studio)
@@ -18,7 +18,7 @@ MotionSmith AI is a growing collection of tools focused on AI-assisted character
 
 **Download:** https://github.com/webportalim/MotionSmith-Surface/raw/refs/heads/main/motionsmith_surface.zip
 
-**Documentation:** https://motionsmithai.blogspot.com/p/motionsmith-surface-docs.html
+**Documentation:** https://www.motionsmithai.com/p/motionsmith-surface-docs.html
 
 ### Short post — X / Bluesky / Threads
 
@@ -43,7 +43,7 @@ MotionSmith AI is a growing collection of tools focused on AI-assisted character
 >
 > Repository & download: https://github.com/webportalim/MotionSmith-Surface
 >
-> Documentation: https://motionsmithai.blogspot.com/p/motionsmith-surface-docs.html
+> Documentation: https://www.motionsmithai.com/p/motionsmith-surface-docs.html
 >
 > I'd particularly value feedback from Blender artists and technical artists testing real production assets.
 >
@@ -69,7 +69,7 @@ MotionSmith AI is a growing collection of tools focused on AI-assisted character
 
 **Fab listing:** https://www.fab.com/listings/21c531e5-02b0-4d4a-960d-8cceab5dba34
 
-**Documentation:** https://motionsmithai.blogspot.com/p/docs.html
+**Documentation:** https://www.motionsmithai.com/p/motionsmith-v1-docs.html
 
 **Availability note:** As of 19 October 2026, the GitHub repository has **no GitHub Release** and does not contain a downloadable plugin ZIP. Do not tell users to download it from GitHub Releases unless one has been published.
 
@@ -94,7 +94,7 @@ MotionSmith AI is a growing collection of tools focused on AI-assisted character
 >
 > Explore the project: https://github.com/webportalim/MotionSmith-Kimodo-Animation-Studio
 >
-> Documentation: https://motionsmithai.blogspot.com/p/docs.html
+> Documentation: https://www.motionsmithai.com/p/motionsmith-v1-docs.html
 >
 > #UnrealEngine #Animation #GameDevelopment #TechnicalArt
 
@@ -132,7 +132,7 @@ MotionSmith AI is a growing collection of tools focused on AI-assisted character
 >
 > Projects: https://github.com/webportalim
 >
-> Website: https://motionsmithai.blogspot.com/
+> Website: https://www.motionsmithai.com/
 >
 > Feedback and real-world test cases are welcome.
 >
